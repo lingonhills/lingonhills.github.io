@@ -3,7 +3,7 @@
     <title>lingonhills blog</title>
     <link href="https://lingonhills.github.io/feed.xml" rel="self" />
     <link href="https://lingonhills.github.io" />
-    <updated>2026-11-28T19:39:57+08:00</updated>
+    <updated>2026-11-28T19:52:09+08:00</updated>
     <author>
         <name>Ling on HilLs</name>
     </author>
@@ -30,9 +30,10 @@
     try
   </p>
 
-  <p>
-    
-  </p>
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://lingonhills.github.io/media/posts/1/1.jpg" height="3024" width="4032" alt=""  sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://lingonhills.github.io/media/posts/1/responsive/1-xs.jpg 300w ,https://lingonhills.github.io/media/posts/1/responsive/1-sm.jpg 480w ,https://lingonhills.github.io/media/posts/1/responsive/1-md.jpg 768w ,https://lingonhills.github.io/media/posts/1/responsive/1-lg.jpg 1024w">
+      
+    </figure>
             ]]>
         </content>
     </entry>

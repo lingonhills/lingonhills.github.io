@@ -5,7 +5,6 @@
     "home_page_url": "https://lingonhills.github.io",
     "feed_url": "https://lingonhills.github.io/feed.json",
     "user_comment": "",
-    "icon": "https://lingonhills.github.io/media/website/home-page.jpg",
     "author": {
         "name": "Ling on HilLs"
     },
@@ -15,14 +14,14 @@
             "url": "https://lingonhills.github.io/try/",
             "title": "try",
             "summary": "try",
-            "content_html": "\n  <p>\n    try\n  </p>\n\n  <p>\n    \n  </p>",
+            "content_html": "\n  <p>\n    try\n  </p>\n\n    <figure class=\"post__image post__image--center\">\n      <img loading=\"lazy\" src=\"https://lingonhills.github.io/media/posts/1/1.jpg\" height=\"3024\" width=\"4032\" alt=\"\"  sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://lingonhills.github.io/media/posts/1/responsive/1-xs.jpg 300w ,https://lingonhills.github.io/media/posts/1/responsive/1-sm.jpg 480w ,https://lingonhills.github.io/media/posts/1/responsive/1-md.jpg 768w ,https://lingonhills.github.io/media/posts/1/responsive/1-lg.jpg 1024w\">\n      \n    </figure>",
             "author": {
                 "name": "Ling on HilLs"
             },
             "tags": [
             ],
             "date_published": "2026-11-28T19:39:57+08:00",
-            "date_modified": "2026-11-28T19:39:57+08:00"
+            "date_modified": "2026-11-28T19:52:09+08:00"
         }
     ]
 }
