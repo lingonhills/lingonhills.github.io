@@ -1,14 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-    <title>lingonhills blog</title>
+    <title>Ling on HilLs</title>
     <link href="https://lingonhills.github.io/feed.xml" rel="self" />
     <link href="https://lingonhills.github.io" />
-    <updated>2026-11-28T19:52:09+08:00</updated>
+    <updated>2026-11-28T19:58:47+08:00</updated>
     <author>
         <name>Ling on HilLs</name>
     </author>
     <id>https://lingonhills.github.io</id>
 
+    <entry>
+        <title>illustration</title>
+        <author>
+            <name>Ling on HilLs</name>
+        </author>
+        <link href="https://lingonhills.github.io/illustration/"/>
+        <id>https://lingonhills.github.io/illustration/</id>
+        <media:content url="https://lingonhills.github.io/media/posts/3/1126Meng-Mian.jpg" medium="image" />
+
+        <updated>2026-11-28T19:58:22+08:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://lingonhills.github.io/media/posts/3/1126Meng-Mian.jpg" class="type:primaryImage" alt="" /></p>
+                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://lingonhills.github.io/media/posts/3/gallery/1126Zhao-Pian-Lian-Xi.jpg" data-size="2039x2894"><img loading="lazy" src="https://lingonhills.github.io/media/posts/3/gallery/1126Zhao-Pian-Lian-Xi-thumbnail.jpg" alt="" width="768" height="1090"></a></figure>
+<figure class="gallery__item"><a href="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-2.jpg" data-size="2039x2894"><img loading="lazy" src="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-2-thumbnail.jpg" alt="" width="768" height="1090"></a></figure>
+<figure class="gallery__item"><a href="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-3.jpg" data-size="2039x2894"><img loading="lazy" src="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-3-thumbnail.jpg" alt="" width="768" height="1090"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>try</title>
         <author>
@@ -16,15 +38,18 @@
         </author>
         <link href="https://lingonhills.github.io/try/"/>
         <id>https://lingonhills.github.io/try/</id>
+        <media:content url="https://lingonhills.github.io/media/posts/1/1-2.jpg" medium="image" />
 
         <updated>2026-11-28T19:39:57+08:00</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://lingonhills.github.io/media/posts/1/1-2.jpg" alt="" />
                     try
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://lingonhills.github.io/media/posts/1/1-2.jpg" class="type:primaryImage" alt="" /></p>
                 
   <p>
     try
