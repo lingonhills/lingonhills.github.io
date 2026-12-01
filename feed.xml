@@ -3,26 +3,50 @@
     <title>Ling on HilLs 嶺上苓</title>
     <link href="https://lingonhills.github.io/feed.xml" rel="self" />
     <link href="https://lingonhills.github.io" />
-    <updated>2026-12-01T23:15:02+08:00</updated>
+    <updated>2026-12-02T00:21:38+08:00</updated>
     <author>
         <name>Ling on HilLs</name>
     </author>
     <id>https://lingonhills.github.io</id>
 
     <entry>
-        <title>illustration 插圖</title>
+        <title>漫畫：液態花短篇集</title>
+        <author>
+            <name>Ling on HilLs</name>
+        </author>
+        <link href="https://lingonhills.github.io/man-huaye-tai-hua-duan-pian-ji.html"/>
+        <id>https://lingonhills.github.io/man-huaye-tai-hua-duan-pian-ji.html</id>
+        <media:content url="https://lingonhills.github.io/media/posts/4/comic-3.jpg" medium="image" />
+
+        <updated>2026-12-02T00:15:58+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://lingonhills.github.io/media/posts/4/comic-3.jpg" alt="" />
+                    try.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://lingonhills.github.io/media/posts/4/comic-3.jpg" class="type:primaryImage" alt="" /></p>
+                <p>try.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>illustration</title>
         <author>
             <name>Ling on HilLs</name>
         </author>
         <link href="https://lingonhills.github.io/illustration.html"/>
         <id>https://lingonhills.github.io/illustration.html</id>
-        <media:content url="https://lingonhills.github.io/media/posts/3/1126Meng-Mian.jpg" medium="image" />
+        <media:content url="https://lingonhills.github.io/media/posts/3/illust-26-04.png" medium="image" />
 
         <updated>2026-11-28T19:58:22+08:00</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://lingonhills.github.io/media/posts/3/1126Meng-Mian.jpg" class="type:primaryImage" alt="" /></p>
+                    <p><img src="https://lingonhills.github.io/media/posts/3/illust-26-04.png" class="type:primaryImage" alt="" /></p>
                 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
 <figure class="gallery__item"><a href="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-2.jpg" data-size="2039x2894"><img loading="lazy" src="https://lingonhills.github.io/media/posts/3/gallery/1126Meng-Mian-2-thumbnail.jpg" alt="" width="768" height="1090"></a></figure>
 <figure class="gallery__item"><a href="https://lingonhills.github.io/media/posts/3/gallery/illust-26-04.png" data-size="2039x2894"><img loading="lazy" src="https://lingonhills.github.io/media/posts/3/gallery/illust-26-04-thumbnail.png" alt="" width="768" height="1090"></a></figure>
@@ -36,7 +60,7 @@
         </content>
     </entry>
     <entry>
-        <title>Manga 漫畫：《在抵達天堂之際，妳說》</title>
+        <title>漫畫：《在抵達天堂之際，妳說》</title>
         <author>
             <name>Ling on HilLs</name>
         </author>
